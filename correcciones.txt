@@ -23,4 +23,15 @@ TS4: Estimadores
     * En la conclusión decís: "Se observa una reducción general en la varianza de los estimadores, reflejando 
       una mayor estabilidad de las mediciones frente a la disminución del piso de ruido." Los estimadores son
       afectados entonces por el ruido en la señal?
+
+* TS7. Filtros Digitales
+
+    * No queda claro en la justificación del diseño de la plantilla el criterio que usaron para definir los valores 
+      de la frecuencia de stop y de paso de las bajas frecuencias. Falta un poco más de trabajo en este punto.
+    * En el gráfico de la respuesta en frecuencia de módulo de los filtros FIR faltó agregar la plantilla para que
+      quede claro a simple vista si cumplen o no los filtros diseñados.
+    * En los gráficos de las señales ECG en el dominio del tiempo hubiese sido más adecuado usar en el eje horizontal
+      unidades de tiempo física, digo milisegundos o segundos.
+    * Falta trabajo en la conclusión.
+ 
     
